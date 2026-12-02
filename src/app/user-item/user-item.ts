@@ -1,5 +1,4 @@
-import { Component } from '@angular/core';
-
+import { Component, Input } from '@angular/core';
 @Component({
   selector: 'app-user-item',
   imports: [],
@@ -7,11 +6,9 @@ import { Component } from '@angular/core';
   styleUrl: './user-item.css',
 })
 export class UserItem {
-  name: string;
-  constructor() {
-    this.name = 'Felipe';
+  @Input() name = '';
   }
 
   
      
-}
+
